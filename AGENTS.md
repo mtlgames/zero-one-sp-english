@@ -9,7 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Extract:  `tools/extract.py` (scene text -> script/<idx>.json + tm.json); `tools/ui.py extract` (refresh script/ui.json)
 - Batches:  `tools/batches.py split|check bNNN|merge`; fragments `tools/fragments.py split|merge`; overflow `tools/fit.py list|check "text"|merge`
 - Release:  README patch = build/zero_one_sp_en.bps against the clean 16 MiB ROM (output 32 MiB). Never publish without the user.
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 $SKILL/scripts/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Modules (tools/, flat scripts: `import rom`; tests put tools/ on sys.path in tests/__init__.py)
 rom: paths, resource dir 0xFD2A0C (884 LZ77 ptrs), scenes 752-883 | lz77, huff: BIOS codecs | script: scene block codec
